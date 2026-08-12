@@ -1,4 +1,5 @@
 .stepik/
+.offline-stepik/
 __pycache__/
 *.pyc
 .venv/
