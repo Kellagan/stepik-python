@@ -1,0 +1,7 @@
+{
+  "python.defaultInterpreterPath": "/usr/bin/python3",
+  "python.terminal.activateEnvironment": false,
+  "files.trimTrailingWhitespace": true,
+  "editor.formatOnSave": true,
+  "terminal.integrated.cwd": "${workspaceFolder}"
+}
